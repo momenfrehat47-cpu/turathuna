@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تراثنا — أصالة أردنية بين يديك</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+/* ===== RESET & BASE ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#F8F0DC;
+  --cream-light:#FDF9F0;
+  --brown:#6B3D2A;
+  --brown-dark:#4A2518;
+  --brown-light:#9B6B50;
+  --red:#9B1B30;
+  --red-dark:#7A1424;
+  --gold:#C4922A;
+  --gold-light:#E8B84B;
+  --dark:#2C2118;
+  --white:#FFFFFF;
+  --gray:#888;
+  --border:#D4B896;
+  --shadow:rgba(44,33,24,0.12);
+  --transition:.3s cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--cream-light);color:var(--dark);direction:rtl;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{cursor:pointer;font-family:'Tajawal',sans-serif}
+input,textarea,select{font-family:'Tajawal',sans-serif}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* ===== ANNOUNCEMENT BAR ===== */
+.announce-bar{background:var(--red);color:#fff;text-align:center;padding:9px 1rem;font-size:.82rem;font-weight:500;letter-spacing:.3px}
+.announce-bar span{color:var(--gold-light);font-weight:700}
+
+/* ===== NAVBAR ===== */
+nav{background:var(--dark);position:sticky;top:0;z-index:1000;box-shadow:0 2px 20px rgba(0,0,0,.3)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:68px;max-width:1300px;margin:0 auto}
+.nav-logo{display:flex;flex-direction:column;cursor:pointer}
+.logo-main{font-family:'Amiri',serif;font-size:1.75rem;color:var(--gold);line-height:1;letter-spacing:1px}
+.logo-sub{font-size:.65rem;color:rgba(255,255,255,.45);letter-spacing:3px;font-weight:300;margin-top:1px}
+.nav-menu{display:flex;list-style:none;gap:.25rem}
+.nav-menu a{color:rgba(255,255,255,.8);font-size:.9rem;padding:6px 12px;border-radius:4px;transition:var(--transition);display:block;font-weight:400}
+.nav-menu a:hover,.nav-menu a.active{color:var(--gold);background:rgba(196,146,42,.1)}
+.nav-actions{display:flex;align-items:center;gap:.75rem}
+.search-wrap{position:relative}
+.search-wrap input{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;padding:8px 14px 8px 38px;border-radius:25px;font-size:.85rem;width:200px;outline:none;transition:var(--transition)}
+.search-wrap input::placeholder{color:rgba(255,255,255,.4)}
+.search-wrap input:focus{border-color:var(--gold);background:rgba(255,255,255,.12);width:240px}
+.search-wrap i{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:rgba(255,255,255,.4);font-size:.85rem;pointer-events:none}
+.nav-btn{background:none;border:none;color:rgba(255,255,255,.75);font-size:1.15rem;padding:8px;border-radius:6px;transition:var(--transition);position:relative}
+.nav-btn:hover{color:var(--gold);background:rgba(196,146,42,.1)}
+.nav-badge{position:absolute;top:2px;right:2px;background:var(--red);color:#fff;font-size:.6rem;width:17px;height:17px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;border:2px solid var(--dark)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:6px}
+.hamburger span{width:24px;height:2px;background:rgba(255,255,255,.8);border-radius:2px;display:block;transition:var(--transition)}
+.mobile-menu{display:none;background:var(--dark);padding:1rem 2rem;border-top:1px solid rgba(255,255,255,.08)}
+.mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:.25rem}
+.mobile-menu a{color:rgba(255,255,255,.8);display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.95rem}
+
+/* ===== PAGES ===== */
+.page{display:none;min-height:60vh}
+.page.active{display:block}
+
+/* ===== HERO ===== */
+.hero{background:var(--dark);position:relative;overflow:hidden;padding:5rem 2rem 4rem}
+.hero-pattern{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C4922A'%3E%3Cpolygon points='40,0 80,40 40,80 0,40'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-ornament{position:absolute;font-size:180px;color:var(--gold);opacity:.04;font-family:'Amiri',serif;top:50%;transform:translateY(-50%);right:-30px;line-height:1;pointer-events:none}
+.hero-ornament-l{position:absolute;font-size:180px;color:var(--gold);opacity:.04;font-family:'Amiri',serif;top:50%;transform:translateY(-50%);left:-30px;line-height:1;pointer-events:none}
+.hero-content{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero-tag{background:rgba(196,146,42,.15);border:1px solid rgba(196,146,42,.35);color:var(--gold-light);padding:5px 16px;border-radius:20px;font-size:.78rem;font-weight:600;letter-spacing:1.5px;display:inline-block;margin-bottom:1.25rem}
+.hero h1{font-family:'Amiri',serif;font-size:3.2rem;color:#fff;line-height:1.25;margin-bottom:1rem}
+.hero h1 span{color:var(--gold)}
+.hero p{color:rgba(255,255,255,.65);font-size:1rem;line-height:1.8;margin-bottom:2rem;font-weight:300}
+.hero-btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:11px 24px;border-radius:5px;font-size:.9rem;font-weight:600;border:2px solid transparent;transition:var(--transition)}
+.btn-gold{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold-light);border-color:var(--gold-light);transform:translateY(-2px);box-shadow:0 6px 20px rgba(196,146,42,.35)}
+.btn-outline-white{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-outline-white:hover{border-color:#fff;background:rgba(255,255,255,.08);transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff;border-color:var(--red)}
+.btn-red:hover{background:var(--red-dark);border-color:var(--red-dark);transform:translateY(-2px)}
+.btn-brown{background:var(--brown);color:#fff;border-color:var(--brown)}
+.btn-brown:hover{background:var(--brown-dark);transform:translateY(-2px)}
+.btn-outline-brown{background:transparent;color:var(--brown);border-color:var(--brown)}
+.btn-outline-brown:hover{background:var(--brown);color:#fff}
+.btn-sm{padding:7px 16px;font-size:.82rem}
+.btn-full{width:100%;justify-content:center}
+.hero-visual{display:flex;align-items:center;justify-content:center}
+.hero-cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;transform:rotate(-3deg)}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(196,146,42,.25);border-radius:12px;padding:1.25rem;text-align:center;transition:var(--transition)}
+.hero-card:nth-child(2){transform:translateY(20px)}
+.hero-card:nth-child(4){transform:translateY(20px)}
+.hero-card:hover{background:rgba(255,255,255,.12);border-color:rgba(196,146,42,.5);transform:translateY(-4px)!important}
+.hero-card .icon{font-size:2.5rem;margin-bottom:.5rem}
+.hero-card p{font-size:.78rem;color:rgba(255,255,255,.7)}
+
+/* ===== CATEGORIES SECTION ===== */
+.section{padding:3.5rem 2rem;max-width:1300px;margin:0 auto}
+.section-alt{background:var(--cream)}
+.section-alt .section{max-width:unset}
+.section-alt .section-inner{max-width:1300px;margin:0 auto;padding:3.5rem 2rem}
+.s-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:2.25rem;gap:1rem}
+.s-title{font-family:'Amiri',serif;font-size:2rem;color:var(--brown);position:relative;padding-bottom:.75rem}
+.s-title::after{content:'';position:absolute;bottom:0;right:0;width:45px;height:3px;background:var(--gold);border-radius:2px}
+.s-link{color:var(--red);font-size:.88rem;font-weight:600;display:flex;align-items:center;gap:.3rem;transition:var(--transition);white-space:nowrap}
+.s-link:hover{gap:.6rem}
+.cats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.cat-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:1.5rem 1rem;text-align:center;cursor:pointer;transition:var(--transition);position:relative;overflow:hidden}
+.cat-card::before{content:'';position:absolute;bottom:0;right:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),var(--brown));transform:scaleX(0);transition:var(--transition);transform-origin:right}
+.cat-card:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 12px 30px var(--shadow)}
+.cat-card:hover::before{transform:scaleX(1)}
+.cat-icon{font-size:2.5rem;margin-bottom:.75rem;display:block}
+.cat-name{font-size:.9rem;font-weight:600;color:var(--dark)}
+.cat-count{font-size:.75rem;color:var(--gray);margin-top:.25rem}
+
+/* ===== PRODUCTS ===== */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem;align-items:center}
+.filter-btn{background:var(--white);border:1.5px solid var(--border);color:var(--dark);padding:7px 16px;border-radius:25px;font-size:.83rem;font-weight:500;transition:var(--transition)}
+.filter-btn:hover,.filter-btn.active{background:var(--brown);color:#fff;border-color:var(--brown)}
+.sort-select{margin-right:auto;padding:7px 14px;border:1.5px solid var(--border);border-radius:6px;font-size:.83rem;outline:none;background:var(--white);color:var(--dark)}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5rem}
+.prod-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;overflow:hidden;transition:var(--transition);cursor:pointer;position:relative}
+.prod-card:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 16px 40px var(--shadow)}
+.prod-card-img{position:relative;height:220px;display:flex;align-items:center;justify-content:center;font-size:6rem;overflow:hidden}
+.prod-card-img-bg{position:absolute;inset:0;transition:var(--transition)}
+.prod-card:hover .prod-card-img-bg{transform:scale(1.05)}
+.prod-badge{position:absolute;top:10px;right:10px;padding:4px 10px;border-radius:4px;font-size:.7rem;font-weight:700;z-index:1}
+.badge-sale{background:var(--red);color:#fff}
+.badge-new{background:var(--brown);color:#fff}
+.badge-best{background:var(--gold);color:var(--dark)}
+.prod-wishlist{position:absolute;top:10px;left:10px;width:32px;height:32px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;border:none;color:var(--gray);font-size:.85rem;transition:var(--transition);z-index:1}
+.prod-wishlist:hover,.prod-wishlist.active{color:var(--red);background:#fff}
+.prod-info{padding:1rem 1.1rem}
+.prod-cat{font-size:.72rem;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.3rem}
+.prod-name{font-size:.95rem;font-weight:700;color:var(--dark);margin-bottom:.4rem;line-height:1.4}
+.prod-desc{font-size:.78rem;color:var(--gray);line-height:1.6;margin-bottom:.6rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prod-stars{display:flex;align-items:center;gap:.3rem;margin-bottom:.7rem}
+.stars{color:var(--gold);font-size:.8rem}
+.stars-count{font-size:.75rem;color:var(--gray)}
+.prod-price-row{display:flex;align-items:center;gap:.5rem;margin-bottom:.8rem}
+.prod-price{font-size:1.1rem;font-weight:700;color:var(--red)}
+.prod-old-price{font-size:.82rem;color:#bbb;text-decoration:line-through}
+.prod-actions{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}
+.no-results{text-align:center;padding:4rem 2rem;color:var(--gray)}
+.no-results i{font-size:3rem;margin-bottom:1rem;display:block;color:var(--border)}
+
+/* ===== PRODUCT DETAIL ===== */
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.detail-img-area{position:relative}
+.detail-img-main{background:var(--cream);border:2px solid var(--border);border-radius:16px;height:400px;display:flex;align-items:center;justify-content:center;font-size:10rem;margin-bottom:1rem}
+.detail-thumbs{display:flex;gap:.5rem}
+.detail-thumb{width:70px;height:70px;background:var(--cream);border:2px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;cursor:pointer;transition:var(--transition)}
+.detail-thumb:hover,.detail-thumb.active{border-color:var(--gold)}
+.detail-info{padding:.5rem 0}
+.detail-cat{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:.4rem}
+.detail-name{font-family:'Amiri',serif;font-size:2rem;color:var(--dark);line-height:1.3;margin-bottom:.75rem}
+.detail-stars{display:flex;align-items:center;gap:.5rem;margin-bottom:1rem}
+.detail-stars .stars{font-size:1rem}
+.detail-price-area{display:flex;align-items:baseline;gap:.75rem;margin-bottom:1.25rem;padding:1rem;background:var(--cream);border-radius:10px;border:1px solid var(--border)}
+.detail-price{font-size:1.8rem;font-weight:700;color:var(--red)}
+.detail-old{font-size:1.1rem;color:#bbb;text-decoration:line-through}
+.detail-save{font-size:.78rem;background:var(--red);color:#fff;padding:3px 8px;border-radius:3px;font-weight:600}
+.detail-desc{font-size:.92rem;line-height:1.9;color:#555;margin-bottom:1.5rem}
+.detail-attrs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.5rem}
+.detail-attr{background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:.7rem 1rem}
+.detail-attr-label{font-size:.72rem;color:var(--gray);font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.2rem}
+.detail-attr-val{font-size:.88rem;font-weight:600;color:var(--dark)}
+.qty-row{display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem}
+.qty-label{font-size:.88rem;font-weight:600;color:var(--dark)}
+.qty-ctrl{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:8px;overflow:hidden}
+.qty-ctrl button{width:36px;height:36px;background:var(--cream);border:none;font-size:1.1rem;color:var(--dark);transition:var(--transition)}
+.qty-ctrl button:hover{background:var(--brown);color:#fff}
+.qty-ctrl span{width:44px;text-align:center;font-weight:700;font-size:.95rem;background:#fff}
+.detail-btns{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.5rem}
+.detail-features{display:flex;flex-wrap:wrap;gap:.75rem}
+.feature-chip{display:flex;align-items:center;gap:.4rem;background:var(--cream);border:1px solid var(--border);border-radius:6px;padding:.4rem .8rem;font-size:.78rem;color:var(--dark)}
+.feature-chip i{color:var(--gold)}
+.reviews-section{margin-top:3rem;border-top:2px solid var(--border);padding-top:2.5rem}
+.review-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.25rem;margin-bottom:1rem}
+.review-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.reviewer{display:flex;align-items:center;gap:.75rem}
+.reviewer-avatar{width:38px;height:38px;border-radius:50%;background:var(--brown);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.reviewer-name{font-weight:600;font-size:.88rem}
+.reviewer-date{font-size:.72rem;color:var(--gray)}
+.review-text{font-size:.86rem;line-height:1.7;color:#555}
+
+/* ===== CART ===== */
+.cart-layout{display:grid;grid-template-columns:1fr 340px;gap:2rem;align-items:start}
+.cart-items{background:var(--white);border:1.5px solid var(--border);border-radius:14px;overflow:hidden}
+.cart-items-head{padding:1.25rem 1.5rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.cart-items-head h3{font-family:'Amiri',serif;font-size:1.3rem;color:var(--brown)}
+.cart-item{display:flex;align-items:center;gap:1rem;padding:1.25rem 1.5rem;border-bottom:1px solid var(--border);transition:var(--transition)}
+.cart-item:last-child{border-bottom:none}
+.cart-item:hover{background:var(--cream-light)}
+.cart-item-icon{width:70px;height:70px;background:var(--cream);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:2.2rem;flex-shrink:0;border:1px solid var(--border)}
+.cart-item-info{flex:1;min-width:0}
+.cart-item-name{font-weight:700;font-size:.92rem;margin-bottom:.2rem;color:var(--dark)}
+.cart-item-cat{font-size:.75rem;color:var(--gold);margin-bottom:.5rem;font-weight:600}
+.cart-item-price{font-size:.95rem;font-weight:700;color:var(--red)}
+.cart-qty{display:flex;align-items:center;border:1px solid var(--border);border-radius:6px;overflow:hidden}
+.cart-qty button{width:30px;height:30px;background:var(--cream);border:none;font-size:.9rem;color:var(--dark);transition:var(--transition)}
+.cart-qty button:hover{background:var(--brown);color:#fff}
+.cart-qty span{width:36px;text-align:center;font-weight:700;font-size:.88rem;background:#fff}
+.cart-remove{color:var(--gray);background:none;border:none;font-size:.9rem;padding:6px;border-radius:6px;transition:var(--transition)}
+.cart-remove:hover{color:var(--red);background:rgba(155,27,48,.08)}
+.cart-empty{text-align:center;padding:4rem 2rem;color:var(--gray)}
+.cart-empty i{font-size:3.5rem;margin-bottom:1rem;display:block;color:var(--border)}
+.cart-summary{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:sticky;top:90px}
+.cart-summary h3{font-family:'Amiri',serif;font-size:1.3rem;color:var(--brown);margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:2px solid var(--gold)}
+.summary-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:.75rem;font-size:.9rem}
+.summary-row span:first-child{color:var(--gray)}
+.summary-row span:last-child{font-weight:600;color:var(--dark)}
+.summary-divider{border:none;border-top:1.5px dashed var(--border);margin:1rem 0}
+.summary-total{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:1.05rem;color:var(--dark);margin-bottom:1.25rem}
+.summary-total span:last-child{color:var(--red);font-size:1.2rem}
+.coupon-wrap{display:flex;gap:.4rem;margin-bottom:1.25rem}
+.coupon-wrap input{flex:1;padding:9px 12px;border:1.5px solid var(--border);border-radius:6px;font-size:.85rem;outline:none}
+.coupon-wrap input:focus{border-color:var(--gold)}
+
+/* ===== CHECKOUT ===== */
+.checkout-grid{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:start}
+.checkout-form-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:2rem}
+.checkout-form-card h3{font-family:'Amiri',serif;font-size:1.3rem;color:var(--brown);margin-bottom:1.5rem;padding-bottom:.75rem;border-bottom:2px solid var(--gold);display:flex;align-items:center;gap:.5rem}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-grid.full{grid-template-columns:1fr}
+.form-group{display:flex;flex-direction:column;gap:.4rem}
+.form-group label{font-size:.82rem;font-weight:600;color:var(--dark)}
+.form-group label span{color:var(--red)}
+.form-group input,.form-group textarea,.form-group select{padding:10px 14px;border:1.5px solid var(--border);border-radius:7px;font-size:.9rem;outline:none;transition:var(--transition);color:var(--dark);background:var(--cream-light)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold);background:#fff}
+.form-group input.error,.form-group select.error,.form-group textarea.error{border-color:var(--red);background:rgba(155,27,48,.03)}
+.error-msg{color:var(--red);font-size:.75rem;display:none}
+.error-msg.show{display:block}
+.form-group textarea{resize:vertical;min-height:90px}
+.payment-methods{display:flex;flex-direction:column;gap:.6rem;margin-bottom:1rem}
+.payment-opt{display:flex;align-items:center;gap:.75rem;padding:1rem;border:2px solid var(--border);border-radius:8px;cursor:pointer;transition:var(--transition)}
+.payment-opt:hover,.payment-opt.selected{border-color:var(--gold);background:rgba(196,146,42,.05)}
+.payment-opt input[type=radio]{accent-color:var(--gold);width:16px;height:16px}
+.payment-opt-info{flex:1}
+.payment-opt-info strong{display:block;font-size:.9rem;margin-bottom:.1rem}
+.payment-opt-info small{color:var(--gray);font-size:.78rem}
+.payment-opt i{font-size:1.3rem;color:var(--brown)}
+.order-summary-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:sticky;top:90px}
+.order-summary-card h3{font-family:'Amiri',serif;font-size:1.2rem;color:var(--brown);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:2px solid var(--gold)}
+.order-item{display:flex;align-items:center;gap:.75rem;padding:.6rem 0;border-bottom:1px solid rgba(0,0,0,.05)}
+.order-item:last-of-type{border-bottom:1px solid var(--border);margin-bottom:.75rem}
+.order-item-icon{width:44px;height:44px;background:var(--cream);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;border:1px solid var(--border);position:relative}
+.order-qty-badge{position:absolute;top:-6px;right:-6px;background:var(--brown);color:#fff;font-size:.6rem;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.order-item-name{flex:1;font-size:.82rem;font-weight:600;line-height:1.4}
+.order-item-price{font-size:.88rem;font-weight:700;color:var(--red)}
+.steps-progress{display:flex;align-items:center;gap:0;margin-bottom:2rem}
+.step{display:flex;align-items:center;gap:.5rem;flex:1;font-size:.8rem}
+.step-num{width:28px;height:28px;border-radius:50%;background:var(--border);color:var(--gray);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;flex-shrink:0;transition:var(--transition)}
+.step.active .step-num{background:var(--brown);color:#fff}
+.step.done .step-num{background:var(--gold);color:var(--dark)}
+.step-line{flex:1;height:2px;background:var(--border);margin:0 .25rem}
+.step-line.done{background:var(--gold)}
+.step-label{color:var(--gray);font-weight:500}
+.step.active .step-label{color:var(--brown);font-weight:700}
+.success-screen{text-align:center;padding:3rem 2rem;background:var(--white);border:1.5px solid var(--border);border-radius:14px}
+.success-icon{font-size:4rem;margin-bottom:1rem;display:block}
+.success-screen h2{font-family:'Amiri',serif;font-size:2rem;color:var(--brown);margin-bottom:.75rem}
+.success-screen p{color:var(--gray);line-height:1.7;margin-bottom:1.5rem}
+.order-number{background:var(--cream);border:1px solid var(--border);border-radius:8px;padding:.75rem 1.5rem;display:inline-block;font-weight:700;color:var(--dark);margin-bottom:1.5rem}
+
+/* ===== ABOUT ===== */
+.about-hero{background:var(--dark);padding:4rem 2rem;text-align:center;position:relative;overflow:hidden}
+.about-hero::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C4922A' fill-opacity='0.06'%3E%3Cpolygon points='30,0 60,30 30,60 0,30'/%3E%3C/g%3E%3C/svg%3E")}
+.about-hero h1{font-family:'Amiri',serif;font-size:3rem;color:var(--gold);position:relative;z-index:1;margin-bottom:.75rem}
+.about-hero p{color:rgba(255,255,255,.65);max-width:550px;margin:0 auto;line-height:1.8;position:relative;z-index:1}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-bottom:3rem}
+.about-text h2{font-family:'Amiri',serif;font-size:1.8rem;color:var(--brown);margin-bottom:1rem}
+.about-text p{color:#555;line-height:1.9;margin-bottom:1rem;font-size:.94rem}
+.about-visual{background:var(--cream);border:2px solid var(--border);border-radius:16px;height:340px;display:flex;align-items:center;justify-content:center;font-size:8rem}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;margin-top:2rem}
+.value-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;transition:var(--transition)}
+.value-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.value-icon{font-size:2rem;margin-bottom:.75rem;display:block}
+.value-title{font-weight:700;margin-bottom:.4rem;color:var(--dark)}
+.value-desc{font-size:.82rem;color:var(--gray);line-height:1.6}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem}
+.team-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;transition:var(--transition)}
+.team-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.team-avatar{width:70px;height:70px;border-radius:50%;background:var(--brown);margin:0 auto 1rem;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.8rem;border:3px solid var(--gold)}
+.team-name{font-weight:700;margin-bottom:.3rem}
+.team-role{font-size:.8rem;color:var(--gold);font-weight:600}
+.stats-strip{background:var(--brown);padding:2.5rem 2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;text-align:center}
+.stat-item .stat-num{font-family:'Amiri',serif;font-size:2.5rem;color:var(--gold)}
+.stat-item .stat-label{font-size:.82rem;color:rgba(255,255,255,.7);margin-top:.2rem}
+
+/* ===== CONTACT ===== */
+.contact-hero{background:var(--dark);padding:4rem 2rem;text-align:center;position:relative;overflow:hidden}
+.contact-hero::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23C4922A' fill-opacity='0.06'%3E%3Cpolygon points='30,0 60,30 30,60 0,30'/%3E%3C/g%3E%3C/svg%3E")}
+.contact-hero h1{font-family:'Amiri',serif;font-size:3rem;color:var(--gold);position:relative;z-index:1;margin-bottom:.75rem}
+.contact-hero p{color:rgba(255,255,255,.65);position:relative;z-index:1}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.contact-form-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:2rem}
+.contact-form-card h3{font-family:'Amiri',serif;font-size:1.4rem;color:var(--brown);margin-bottom:1.5rem}
+.contact-info-card{display:flex;flex-direction:column;gap:1rem}
+.info-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:1.25rem;display:flex;gap:1rem;align-items:flex-start;transition:var(--transition)}
+.info-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.info-card-icon{width:44px;height:44px;background:var(--cream);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--brown);flex-shrink:0;border:1px solid var(--border)}
+.info-card-text strong{display:block;font-size:.88rem;color:var(--dark);margin-bottom:.2rem}
+.info-card-text span{font-size:.82rem;color:var(--gray);line-height:1.5}
+.social-row{display:flex;gap:.6rem;margin-top:.5rem}
+.social-btn{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--brown);transition:var(--transition)}
+.social-btn:hover{background:var(--brown);color:#fff;border-color:var(--brown)}
+.contact-success{background:rgba(0,150,80,.07);border:1.5px solid rgba(0,150,80,.2);border-radius:10px;padding:1.25rem;text-align:center;display:none}
+.contact-success.show{display:block}
+.contact-success i{color:#00a050;font-size:1.5rem;margin-bottom:.5rem;display:block}
+.contact-success p{color:#007040;font-weight:600;font-size:.9rem}
+
+/* ===== NEWSLETTER ===== */
+.newsletter{background:var(--dark);padding:3.5rem 2rem;text-align:center}
+.newsletter h3{font-family:'Amiri',serif;font-size:2rem;color:var(--gold);margin-bottom:.5rem}
+.newsletter p{color:rgba(255,255,255,.6);margin-bottom:2rem;font-size:.94rem}
+.nl-form{display:flex;gap:.5rem;max-width:460px;margin:0 auto;justify-content:center}
+.nl-form input{flex:1;padding:12px 18px;border:none;border-radius:7px;font-size:.9rem;outline:none;font-family:'Tajawal',sans-serif;text-align:right}
+.nl-form button{padding:12px 22px;background:var(--gold);color:var(--dark);border:none;border-radius:7px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:.9rem;transition:var(--transition);white-space:nowrap}
+.nl-form button:hover{background:var(--gold-light)}
+
+/* ===== FOOTER ===== */
+footer{background:#1a120c;color:#bbb;padding:3rem 2rem 1.5rem}
+.footer-inner{max-width:1300px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:2.5rem;margin-bottom:2.5rem}
+.f-brand .logo-main{font-size:1.5rem;margin-bottom:.75rem;display:inline-block}
+.f-brand p{font-size:.82rem;color:#888;line-height:1.7;max-width:230px}
+.f-col h4{font-size:.9rem;color:var(--gold);font-weight:700;margin-bottom:1rem;letter-spacing:.5px}
+.f-col ul{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.f-col ul li a{font-size:.82rem;color:#888;transition:var(--transition)}
+.f-col ul li a:hover{color:var(--gold)}
+.f-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:gap;gap:.75rem;font-size:.78rem;color:#666}
+.f-bottom-links{display:flex;gap:1.25rem}
+.f-bottom-links a{color:#666;transition:var(--transition)}
+.f-bottom-links a:hover{color:var(--gold)}
+.f-social{display:flex;gap:.5rem}
+.f-social a{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#777;font-size:.8rem;transition:var(--transition)}
+.f-social a:hover{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+
+/* ===== TOAST ===== */
+.toast-container{position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:9999;display:flex;flex-direction:column;gap:.5rem;align-items:center;pointer-events:none}
+.toast{background:var(--dark);color:#fff;padding:10px 20px;border-radius:25px;font-size:.86rem;border:1px solid var(--gold);box-shadow:0 4px 16px rgba(0,0,0,.25);animation:toastIn .3s ease;display:flex;align-items:center;gap:.5rem}
+.toast.success{background:#004d28;border-color:#00a050}
+.toast.error{background:#4d0010;border-color:var(--red)}
+@keyframes toastIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb{background:var(--cream);border-bottom:1px solid var(--border);padding:.75rem 2rem}
+.breadcrumb-inner{max-width:1300px;margin:0 auto;display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--gray)}
+.breadcrumb-inner a{color:var(--brown);font-weight:500}
+.breadcrumb-inner a:hover{color:var(--red)}
+.breadcrumb-inner i{font-size:.7rem}
+
+/* ===== LOADING ===== */
+.page-loader{position:fixed;inset:0;background:var(--dark);z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;transition:opacity .5s}
+.page-loader.hide{opacity:0;pointer-events:none}
+.loader-logo{font-family:'Amiri',serif;font-size:3rem;color:var(--gold);animation:pulse 1.5s ease infinite}
+.loader-bar{width:180px;height:3px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}
+.loader-fill{height:100%;background:var(--gold);border-radius:2px;animation:load 1.5s ease forwards}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+@keyframes load{from{width:0}to{width:100%}}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-content{grid-template-columns:1fr;text-align:center}
+  .hero-visual{display:none}
+  .hero-btns{justify-content:center}
+  .detail-grid,.about-grid,.contact-grid,.cart-layout,.checkout-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cart-summary,.order-summary-card{position:static}
+}
+@media(max-width:768px){
+  .nav-menu,.search-wrap{display:none}
+  .hamburger{display:flex}
+  .hero h1{font-size:2.2rem}
+  .cats-grid{grid-template-columns:repeat(2,1fr)}
+  .products-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .detail-attrs{grid-template-columns:1fr}
+  .steps-progress{display:none}
+  .nl-form{flex-direction:column}
+  .f-bottom{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){
+  .products-grid{grid-template-columns:1fr}
+  .hero{padding:3rem 1.25rem 2.5rem}
+  .section,.breadcrumb{padding-right:1.25rem;padding-left:1.25rem}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="page-loader" id="loader">
+  <div class="loader-logo">تراثنا</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ANNOUNCE -->
+<div class="announce-bar">🎉 شحن مجاني على الطلبات التي تتجاوز <span>50 دينار</span> داخل الأردن | استخدم الكود <span>TURATH20</span> لخصم 20%</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="goto('home')">
+      <span class="logo-main">تراثنا</span>
+      <span class="logo-sub">TURATHUNA</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#" onclick="goto('home');return false" data-page="home">الرئيسية</a></li>
+      <li><a href="#" onclick="goto('products');return false" data-page="products">المنتجات</a></li>
+      <li><a href="#" onclick="goto('about');return false" data-page="about">من نحن</a></li>
+      <li><a href="#" onclick="goto('contact');return false" data-page="contact">تواصل معنا</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="search-wrap">
+        <input type="text" id="navSearch" placeholder="ابحث عن منتج..." oninput="handleSearch(this.value)">
+        <i class="fas fa-search"></i>
+      </div>
+      <button class="nav-btn" onclick="goto('cart')" title="السلة">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="nav-badge" id="cartBadge">0</span>
+      </button>
+      <button class="nav-btn" onclick="goto('account')" title="الحساب">
+        <i class="fas fa-user"></i>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#" onclick="goto('home');toggleMenu();return false">🏠 الرئيسية</a></li>
+      <li><a href="#" onclick="goto('products');toggleMenu();return false">🛍️ المنتجات</a></li>
+      <li><a href="#" onclick="goto('about');toggleMenu();return false">ℹ️ من نحن</a></li>
+      <li><a href="#" onclick="goto('contact');toggleMenu();return false">📞 تواصل معنا</a></li>
+      <li><a href="#" onclick="goto('cart');toggleMenu();return false">🛒 السلة (<span id="mCartBadge">0</span>)</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- =================== HOME PAGE =================== -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-pattern"></div>
+    <div class="hero-ornament">✦</div>
+    <div class="hero-ornament-l">✦</div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="hero-tag">🇯🇴 تراث أردني أصيل</span>
+        <h1>تراثنا...<br><span>أصالة أردنية</span><br>بين يديك</h1>
+        <p>اكتشف كنوز الحرف اليدوية الأردنية الأصيلة، من التطريز الفلاحي إلى زيت الزيتون البلدي، ومن فخار الكرك إلى هدايا البتراء — كل منتج يحمل قصة وهوية.</p>
+        <div class="hero-btns">
+          <button class="btn btn-gold" onclick="goto('products')"><i class="fas fa-shopping-bag"></i> تسوق الآن</button>
+          <button class="btn btn-outline-white" onclick="goto('about')"><i class="fas fa-info-circle"></i> من نحن</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-cards">
+          <div class="hero-card"><div class="icon">👘</div><p>أزياء تراثية</p></div>
+          <div class="hero-card"><div class="icon">🪔</div><p>حرف يدوية</p></div>
+          <div class="hero-card"><div class="icon">🫒</div><p>منتجات غذائية</p></div>
+          <div class="hero-card"><div class="icon">🏛️</div><p>هدايا تذكارية</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-alt">
+    <div class="section-inner">
+      <div class="s-head">
+        <div class="s-title">تصفح الأقسام</div>
+        <a class="s-link" onclick="goto('products')">عرض الكل <i class="fas fa-arrow-left"></i></a>
+      </div>
+      <div class="cats-grid">
+        <div class="cat-card" onclick="gotoProductsCat('fashion')">
+          <span class="cat-icon">👘</span>
+          <div class="cat-name">الأزياء التراثية</div>
+          <div class="cat-count">12 منتجاً</div>
+        </div>
+        <div class="cat-card" onclick="gotoProductsCat('crafts')">
+          <span class="cat-icon">🪔</span>
+          <div class="cat-name">الحرف اليدوية</div>
+          <div class="cat-count">18 منتجاً</div>
+        </div>
+        <div class="cat-card" onclick="gotoProductsCat('food')">
+          <span class="cat-icon">🫒</span>
+          <div class="cat-name">المنتجات الغذائية</div>
+          <div class="cat-count">24 منتجاً</div>
+        </div>
+        <div class="cat-card" onclick="gotoProductsCat('gifts')">
+          <span class="cat-icon">🏛️</span>
+          <div class="cat-name">الهدايا التذكارية</div>
+          <div class="cat-count">15 منتجاً</div>
+        </div>
+        <div class="cat-card" onclick="gotoProductsCat('accessories')">
+          <span class="cat-icon">📿</span>
+          <div class="cat-name">الإكسسوارات</div>
+          <div class="cat-count">9 منتجات</div>
+        </div>
+        <div class="cat-card" onclick="gotoProductsCat('home')">
+          <span class="cat-icon">🏮</span>
+          <div class="cat-name">ديكور المنزل</div>
+          <div class="cat-count">11 منتجاً</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="s-head">
+      <div class="s-title">أبرز المنتجات</div>
+      <a class="s-link" onclick="goto('products')">عرض الكل <i class="fas fa-arrow-left"></i></a>
+    </div>
+    <div class="products-grid" id="featuredGrid"></div>
+  </div>
+
+  <div class="stats-strip">
+    <div class="stat-item"><div class="stat-num">+2,400</div><div class="stat-label">منتج أردني أصيل</div></div>
+    <div class="stat-item"><div class="stat-num">+180</div><div class="stat-label">حرفي محلي موثوق</div></div>
+    <div class="stat-item"><div class="stat-num">+12,000</div><div class="stat-label">عميل سعيد</div></div>
+    <div class="stat-item"><div class="stat-num">18</div><div class="stat-label">محافظة أردنية</div></div>
+    <div class="stat-item"><div class="stat-num">5★</div><div class="stat-label">تقييم المتجر</div></div>
+  </div>
+
+  <div class="section-alt">
+    <div class="section-inner">
+      <div class="s-head"><div class="s-title">آراء عملائنا</div></div>
+      <div class="products-grid">
+        <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:relative">
+          <div style="font-size:2.5rem;color:var(--gold);opacity:.2;position:absolute;top:.75rem;right:1rem;font-family:serif">❝</div>
+          <p style="font-size:.9rem;line-height:1.8;color:#555;margin-bottom:1rem">اشتريت ثوباً مطرزاً وكانت الجودة استثنائية. التطريز دقيق وأصيل، يذكرني بثياب جدتي. الشحن سريع والتغليف احترافي.</p>
+          <div style="display:flex;align-items:center;gap:.75rem"><div style="width:40px;height:40px;border-radius:50%;background:var(--brown);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">أ</div><div><div style="font-weight:700;font-size:.88rem">أمينة النعيمي</div><div style="font-size:.72rem;color:var(--gold)">★★★★★ — عمّان</div></div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:relative">
+          <div style="font-size:2.5rem;color:var(--gold);opacity:.2;position:absolute;top:.75rem;right:1rem;font-family:serif">❝</div>
+          <p style="font-size:.9rem;line-height:1.8;color:#555;margin-bottom:1rem">زيت الزيتون البلدي مختلف تماماً. طعم وأصالة حقيقية من جبال الأردن. أصبح ثابتاً في مطبخنا كل موسم.</p>
+          <div style="display:flex;align-items:center;gap:.75rem"><div style="width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">خ</div><div><div style="font-weight:700;font-size:.88rem">خالد البدوي</div><div style="font-size:.72rem;color:var(--gold)">★★★★★ — إربد</div></div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:relative">
+          <div style="font-size:2.5rem;color:var(--gold);opacity:.2;position:absolute;top:.75rem;right:1rem;font-family:serif">❝</div>
+          <p style="font-size:.9rem;line-height:1.8;color:#555;margin-bottom:1rem">مجسم البتراء كان هدية مثالية لزوجتي. التفاصيل رائعة والجودة عالية جداً. سأعود للتسوق هنا بالتأكيد.</p>
+          <div style="display:flex;align-items:center;gap:.75rem"><div style="width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--dark);display:flex;align-items:center;justify-content:center;font-weight:700">ع</div><div><div style="font-weight:700;font-size:.88rem">عمر الجراح</div><div style="font-size:.72rem;color:var(--gold)">★★★★★ — الزرقاء</div></div></div>
+        </div>
+        <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:1.5rem;position:relative">
+          <div style="font-size:2.5rem;color:var(--gold);opacity:.2;position:absolute;top:.75rem;right:1rem;font-family:serif">❝</div>
+          <p style="font-size:.9rem;line-height:1.8;color:#555;margin-bottom:1rem">طقم أكواب التراث رائع جداً، أعطيته لأصدقائي الأجانب كهدية وانبهروا بالتصاميم الأردنية الجميلة.</p>
+          <div style="display:flex;align-items:center;gap:.75rem"><div style="width:40px;height:40px;border-radius:50%;background:var(--brown-light);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700">ن</div><div><div style="font-weight:700;font-size:.88rem">نور الشريف</div><div style="font-size:.72rem;color:var(--gold)">★★★★★ — عقبة</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <h3>اشترك في نشرتنا البريدية</h3>
+    <p>كن أول من يعلم عن العروض والمنتجات الجديدة</p>
+    <div class="nl-form">
+      <input type="email" placeholder="بريدك الإلكتروني...">
+      <button onclick="nlSubmit(this)">اشترك الآن</button>
+    </div>
+  </div>
+</div>
+
+<!-- =================== PRODUCTS PAGE =================== -->
+<div class="page" id="page-products">
+  <div class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <a onclick="goto('home')">الرئيسية</a>
+      <i class="fas fa-chevron-left"></i>
+      <span>المنتجات</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="s-head">
+      <div class="s-title">جميع المنتجات</div>
+      <span style="font-size:.85rem;color:var(--gray)" id="productCount"></span>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterCat('all',this)">الكل</button>
+      <button class="filter-btn" onclick="filterCat('fashion',this)">👘 الأزياء</button>
+      <button class="filter-btn" onclick="filterCat('crafts',this)">🪔 الحرف</button>
+      <button class="filter-btn" onclick="filterCat('food',this)">🫒 الغذائية</button>
+      <button class="filter-btn" onclick="filterCat('gifts',this)">🏛️ الهدايا</button>
+      <button class="filter-btn" onclick="filterCat('accessories',this)">📿 إكسسوارات</button>
+      <select class="sort-select" onchange="sortProducts(this.value)">
+        <option value="">الترتيب الافتراضي</option>
+        <option value="price-asc">السعر: الأقل أولاً</option>
+        <option value="price-desc">السعر: الأعلى أولاً</option>
+        <option value="rating">الأعلى تقييماً</option>
+        <option value="newest">الأحدث</option>
+      </select>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</div>
+
+<!-- =================== PRODUCT DETAIL PAGE =================== -->
+<div class="page" id="page-detail">
+  <div class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <a onclick="goto('home')">الرئيسية</a>
+      <i class="fas fa-chevron-left"></i>
+      <a onclick="goto('products')">المنتجات</a>
+      <i class="fas fa-chevron-left"></i>
+      <span id="detailBreadcrumb">تفاصيل المنتج</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="detail-grid" id="detailContent"></div>
+    <div class="reviews-section">
+      <h3 style="font-family:'Amiri',serif;font-size:1.6rem;color:var(--brown);margin-bottom:1.5rem">آراء المشترين</h3>
+      <div id="reviewsList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- =================== CART PAGE =================== -->
+<div class="page" id="page-cart">
+  <div class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <a onclick="goto('home')">الرئيسية</a>
+      <i class="fas fa-chevron-left"></i>
+      <span>سلة المشتريات</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="s-head"><div class="s-title">سلة المشتريات</div></div>
+    <div class="cart-layout" id="cartLayout">
+      <div class="cart-items" id="cartItemsEl">
+        <div class="cart-items-head">
+          <h3>المنتجات</h3>
+          <button class="btn btn-sm" onclick="clearCart()" style="background:none;border:none;color:var(--red);font-size:.82rem;font-weight:600"><i class="fas fa-trash-alt"></i> إفراغ السلة</button>
+        </div>
+        <div id="cartList"></div>
+      </div>
+      <div class="cart-summary">
+        <h3>ملخص الطلب</h3>
+        <div class="summary-row"><span>المجموع الفرعي</span><span id="summarySubtotal">0 د.أ</span></div>
+        <div class="summary-row"><span>الشحن</span><span id="summaryShipping">مجاني 🎉</span></div>
+        <div class="summary-row"><span>الضريبة (16%)</span><span id="summaryTax">0 د.أ</span></div>
+        <div class="summary-row" id="discountRow" style="display:none"><span>الخصم</span><span id="summaryDiscount" style="color:var(--red)">0 د.أ</span></div>
+        <hr class="summary-divider">
+        <div class="summary-total"><span>الإجمالي</span><span id="summaryTotal">0 د.أ</span></div>
+        <div class="coupon-wrap">
+          <input type="text" id="couponInput" placeholder="كود الخصم...">
+          <button class="btn btn-brown btn-sm" onclick="applyCoupon()">تطبيق</button>
+        </div>
+        <button class="btn btn-red btn-full" onclick="goto('checkout')"><i class="fas fa-credit-card"></i> إتمام الشراء</button>
+        <button class="btn btn-outline-brown btn-full" onclick="goto('products')" style="margin-top:.5rem"><i class="fas fa-arrow-right"></i> مواصلة التسوق</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =================== CHECKOUT PAGE =================== -->
+<div class="page" id="page-checkout">
+  <div class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <a onclick="goto('home')">الرئيسية</a>
+      <i class="fas fa-chevron-left"></i>
+      <a onclick="goto('cart')">السلة</a>
+      <i class="fas fa-chevron-left"></i>
+      <span>الدفع</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="steps-progress">
+      <div class="step done"><div class="step-num"><i class="fas fa-check"></i></div><span class="step-label">السلة</span></div>
+      <div class="step-line done"></div>
+      <div class="step active"><div class="step-num">2</div><span class="step-label">البيانات</span></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-num">3</div><span class="step-label">الدفع</span></div>
+      <div class="step-line"></div>
+      <div class="step"><div class="step-num">4</div><span class="step-label">التأكيد</span></div>
+    </div>
+    <div class="checkout-grid" id="checkoutContent">
+      <div>
+        <div class="checkout-form-card" style="margin-bottom:1.25rem">
+          <h3><i class="fas fa-user" style="color:var(--gold)"></i> بيانات الشحن</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>الاسم الأول <span>*</span></label>
+              <input type="text" id="fname" placeholder="محمد">
+              <span class="error-msg" id="fnameErr">الاسم الأول مطلوب</span>
+            </div>
+            <div class="form-group">
+              <label>الاسم الأخير <span>*</span></label>
+              <input type="text" id="lname" placeholder="الخالدي">
+              <span class="error-msg" id="lnameErr">الاسم الأخير مطلوب</span>
+            </div>
+            <div class="form-group">
+              <label>البريد الإلكتروني <span>*</span></label>
+              <input type="email" id="email" placeholder="name@example.com">
+              <span class="error-msg" id="emailErr">بريد إلكتروني صحيح مطلوب</span>
+            </div>
+            <div class="form-group">
+              <label>رقم الهاتف <span>*</span></label>
+              <input type="tel" id="phone" placeholder="+962 7X XXX XXXX">
+              <span class="error-msg" id="phoneErr">رقم هاتف صحيح مطلوب</span>
+            </div>
+            <div class="form-group">
+              <label>المحافظة <span>*</span></label>
+              <select id="city">
+                <option value="">اختر المحافظة</option>
+                <option>عمّان</option><option>إربد</option><option>الزرقاء</option>
+                <option>السلط</option><option>العقبة</option><option>مأدبا</option>
+                <option>الكرك</option><option>الطفيلة</option><option>معان</option>
+                <option>جرش</option><option>عجلون</option><option>المفرق</option>
+              </select>
+              <span class="error-msg" id="cityErr">يرجى اختيار المحافظة</span>
+            </div>
+            <div class="form-group">
+              <label>المنطقة / الحي <span>*</span></label>
+              <input type="text" id="area" placeholder="اسم الحي أو المنطقة">
+              <span class="error-msg" id="areaErr">المنطقة مطلوبة</span>
+            </div>
+          </div>
+          <div class="form-group full" style="margin-top:.75rem">
+            <label>العنوان التفصيلي <span>*</span></label>
+            <textarea id="address" placeholder="اسم الشارع، رقم المبنى، الطابق..."></textarea>
+            <span class="error-msg" id="addressErr">العنوان التفصيلي مطلوب</span>
+          </div>
+          <div class="form-group" style="margin-top:.75rem">
+            <label>ملاحظات إضافية</label>
+            <textarea id="notes" placeholder="أي تعليمات أو ملاحظات للتوصيل..."></textarea>
+          </div>
+        </div>
+        <div class="checkout-form-card">
+          <h3><i class="fas fa-credit-card" style="color:var(--gold)"></i> طريقة الدفع</h3>
+          <div class="payment-methods">
+            <label class="payment-opt selected" onclick="selectPayment(this)">
+              <input type="radio" name="payment" value="cod" checked>
+              <i class="fas fa-money-bill-wave"></i>
+              <div class="payment-opt-info"><strong>الدفع عند الاستلام</strong><small>ادفع نقداً عند وصول الطلب</small></div>
+            </label>
+            <label class="payment-opt" onclick="selectPayment(this)">
+              <input type="radio" name="payment" value="card">
+              <i class="fas fa-credit-card"></i>
+              <div class="payment-opt-info"><strong>بطاقة ائتمانية</strong><small>Visa / Mastercard / Mada</small></div>
+            </label>
+            <label class="payment-opt" onclick="selectPayment(this)">
+              <input type="radio" name="payment" value="zain">
+              <i class="fas fa-mobile-alt"></i>
+              <div class="payment-opt-info"><strong>زين كاش</strong><small>الدفع عبر المحفظة الإلكترونية</small></div>
+            </label>
+          </div>
+          <button class="btn btn-red btn-full" style="margin-top:1rem" onclick="submitOrder()">
+            <i class="fas fa-check-circle"></i> تأكيد الطلب
+          </button>
+        </div>
+      </div>
+      <div class="order-summary-card">
+        <h3>ملخص الطلب</h3>
+        <div id="checkoutOrderItems"></div>
+        <div class="summary-row"><span>المجموع الفرعي</span><span id="coSubtotal">0 د.أ</span></div>
+        <div class="summary-row"><span>الشحن</span><span>مجاني 🎉</span></div>
+        <div class="summary-row"><span>الضريبة (16%)</span><span id="coTax">0 د.أ</span></div>
+        <hr class="summary-divider">
+        <div class="summary-total"><span>الإجمالي</span><span id="coTotal">0 د.أ</span></div>
+        <div style="display:flex;align-items:center;gap:.4rem;font-size:.75rem;color:var(--gray);margin-top:1rem;justify-content:center">
+          <i class="fas fa-lock" style="color:var(--gold)"></i>
+          <span>معاملة آمنة ومشفرة 100%</span>
+        </div>
+      </div>
+    </div>
+    <div id="orderSuccess" style="display:none">
+      <div class="success-screen">
+        <span class="success-icon">🎉</span>
+        <h2>تم تأكيد طلبك بنجاح!</h2>
+        <p>شكراً لثقتك بتراثنا. سيتواصل معك فريقنا خلال 24 ساعة لتأكيد موعد التوصيل.</p>
+        <div class="order-number">رقم الطلب: <span id="orderNum"></span></div>
+        <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-gold" onclick="goto('home')"><i class="fas fa-home"></i> العودة للرئيسية</button>
+          <button class="btn btn-outline-brown" onclick="goto('products')"><i class="fas fa-shopping-bag"></i> مواصلة التسوق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =================== ABOUT PAGE =================== -->
+<div class="page" id="page-about">
+  <div class="about-hero">
+    <h1>من نحن</h1>
+    <p>نحن جسر يربط التراث الأردني الأصيل بأيديكم، حاملين رسالة الحفاظ على الهوية والحرفة الأردنية وتوصيلها للعالم.</p>
+  </div>
+  <div class="section">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>قصتنا</h2>
+        <p>بدأت رحلة تراثنا عام 2019 من قلب السوق العربي في عمّان، حين لاحظ مؤسسونا كيف تتلاشى الحرف اليدوية الأردنية الأصيلة أمام موجة التصنيع العالمية. كانت الرسالة واضحة: نحتاج لمنصة تجمع الحرفيين الأردنيين وتوصل إبداعاتهم للعالم.</p>
+        <p>اليوم نفخر بشراكة تزيد عن 180 حرفياً من 18 محافظة أردنية، نعمل معهم لتوثيق التراث والحفاظ عليه وتقديمه بصورة عصرية تليق بجمال الأصل.</p>
+        <p>كل منتج في تراثنا يحمل قصة، كل خيطة مطرزة هي رواية، وكل إناء فخاري هو لوحة. نحن لا نبيع منتجات، نحن نشارككم قطعة من هوية الأردن.</p>
+      </div>
+      <div class="about-visual">🏺</div>
+    </div>
+    <div class="s-head"><div class="s-title">قيمنا ومبادئنا</div></div>
+    <div class="values-grid">
+      <div class="value-card"><span class="value-icon">🤝</span><div class="value-title">الأمانة والشفافية</div><div class="value-desc">نتعامل بصدق مع عملائنا وحرفائنا ونضمن جودة كل منتج</div></div>
+      <div class="value-card"><span class="value-icon">🌿</span><div class="value-title">الاستدامة</div><div class="value-desc">نحرص على استخدام مواد طبيعية وصديقة للبيئة في كل منتجاتنا</div></div>
+      <div class="value-card"><span class="value-icon">🎨</span><div class="value-title">الأصالة</div><div class="value-desc">كل منتج يمر بفحص دقيق للتأكد من أصالته وجودته العالية</div></div>
+      <div class="value-card"><span class="value-icon">❤️</span><div class="value-title">دعم الحرفيين</div><div class="value-desc">نضمن حصة عادلة للحرفيين من كل عملية بيع لدعم استمراريتهم</div></div>
+    </div>
+    <div style="margin-top:3rem"><div class="s-head"><div class="s-title">فريق العمل</div></div>
+    <div class="team-grid">
+      <div class="team-card"><div class="team-avatar">👨</div><div class="team-name">يوسف الحمدان</div><div class="team-role">المؤسس والرئيس التنفيذي</div></div>
+      <div class="team-card"><div class="team-avatar">👩</div><div class="team-name">ريم النابلسي</div><div class="team-role">مدير المنتجات والجودة</div></div>
+      <div class="team-card"><div class="team-avatar">🧑</div><div class="team-name">سامر العبادي</div><div class="team-role">مدير التسويق والعلاقات</div></div>
+      <div class="team-card"><div class="team-avatar">👩</div><div class="team-name">لينا الزعبي</div><div class="team-role">منسقة الحرفيين والموردين</div></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- =================== CONTACT PAGE =================== -->
+<div class="page" id="page-contact">
+  <div class="contact-hero">
+    <h1>تواصل معنا</h1>
+    <p>نحن هنا لمساعدتك في كل وقت. تواصل معنا وسنرد خلال 24 ساعة.</p>
+  </div>
+  <div class="section">
+    <div class="contact-grid">
+      <div class="contact-form-card">
+        <h3>أرسل رسالة</h3>
+        <div id="contactSuccess" class="contact-success">
+          <i class="fas fa-check-circle"></i>
+          <p>تم إرسال رسالتك بنجاح! سنرد عليك قريباً.</p>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>الاسم الكامل <span style="color:var(--red)">*</span></label>
+          <input type="text" id="cName" placeholder="محمد أحمد الخالدي">
+          <span class="error-msg" id="cNameErr">الاسم مطلوب</span>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>البريد الإلكتروني <span style="color:var(--red)">*</span></label>
+          <input type="email" id="cEmail" placeholder="name@example.com">
+          <span class="error-msg" id="cEmailErr">بريد إلكتروني صحيح مطلوب</span>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>رقم الهاتف</label>
+          <input type="tel" id="cPhone" placeholder="+962 7X XXX XXXX">
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>الموضوع <span style="color:var(--red)">*</span></label>
+          <select id="cSubject">
+            <option value="">اختر الموضوع</option>
+            <option>استفسار عن منتج</option>
+            <option>مشكلة في الطلب</option>
+            <option>طلب الشراكة</option>
+            <option>اقتراح أو شكوى</option>
+            <option>أخرى</option>
+          </select>
+          <span class="error-msg" id="cSubjectErr">يرجى اختيار الموضوع</span>
+        </div>
+        <div class="form-group" style="margin-bottom:1.25rem">
+          <label>الرسالة <span style="color:var(--red)">*</span></label>
+          <textarea id="cMsg" style="min-height:120px" placeholder="اكتب رسالتك هنا..."></textarea>
+          <span class="error-msg" id="cMsgErr">الرسالة مطلوبة (10 أحرف على الأقل)</span>
+        </div>
+        <button class="btn btn-red btn-full" onclick="submitContact()"><i class="fas fa-paper-plane"></i> إرسال الرسالة</button>
+      </div>
+      <div class="contact-info-card">
+        <div class="info-card"><div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div><div class="info-card-text"><strong>العنوان</strong><span>شارع الرينبو، وسط البلد<br>عمّان، الأردن</span></div></div>
+        <div class="info-card"><div class="info-card-icon"><i class="fas fa-phone"></i></div><div class="info-card-text"><strong>الهاتف</strong><span>+962 6 XXX XXXX<br>+962 79 XXX XXXX</span></div></div>
+        <div class="info-card"><div class="info-card-icon"><i class="fas fa-envelope"></i></div><div class="info-card-text"><strong>البريد الإلكتروني</strong><span>info@turathuna.jo<br>support@turathuna.jo</span></div></div>
+        <div class="info-card"><div class="info-card-icon"><i class="fas fa-clock"></i></div><div class="info-card-text"><strong>ساعات العمل</strong><span>السبت – الخميس: 9 ص – 9 م<br>الجمعة: 2 م – 8 م</span></div></div>
+        <div class="info-card">
+          <div class="info-card-icon"><i class="fas fa-share-alt"></i></div>
+          <div class="info-card-text">
+            <strong>تابعنا</strong>
+            <div class="social-row">
+              <a class="social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a class="social-btn" title="Twitter/X"><i class="fab fa-twitter"></i></a>
+              <a class="social-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+              <a class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- =================== ACCOUNT PAGE =================== -->
+<div class="page" id="page-account">
+  <div class="section" style="max-width:450px">
+    <div class="s-head"><div class="s-title">حساب المستخدم</div></div>
+    <div style="background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:2rem">
+      <div style="display:flex;margin-bottom:1.5rem;border:1.5px solid var(--border);border-radius:8px;overflow:hidden">
+        <button class="tab-toggle active" id="loginTab" onclick="switchAccountTab('login')" style="flex:1;padding:10px;background:#fff;border:none;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:600;color:var(--dark);cursor:pointer;transition:.2s">تسجيل الدخول</button>
+        <button class="tab-toggle" id="registerTab" onclick="switchAccountTab('register')" style="flex:1;padding:10px;background:var(--cream);border:none;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:500;color:var(--gray);cursor:pointer;transition:.2s">إنشاء حساب</button>
+      </div>
+      <div id="loginForm">
+        <div class="form-group" style="margin-bottom:1rem"><label>البريد الإلكتروني</label><input type="email" placeholder="name@example.com"></div>
+        <div class="form-group" style="margin-bottom:1.25rem"><label>كلمة المرور</label><input type="password" placeholder="••••••••"></div>
+        <button class="btn btn-red btn-full" onclick="showToast('تم تسجيل الدخول بنجاح!','success')"><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</button>
+        <p style="text-align:center;font-size:.8rem;color:var(--gray);margin-top:1rem">نسيت كلمة المرور؟ <a href="#" style="color:var(--red);font-weight:600">استعادتها</a></p>
+      </div>
+      <div id="registerForm" style="display:none">
+        <div class="form-grid"><div class="form-group"><label>الاسم الأول</label><input type="text" placeholder="محمد"></div><div class="form-group"><label>الاسم الأخير</label><input type="text" placeholder="الخالدي"></div></div>
+        <div class="form-group" style="margin:1rem 0"><label>البريد الإلكتروني</label><input type="email" placeholder="name@example.com"></div>
+        <div class="form-group" style="margin-bottom:1rem"><label>رقم الهاتف</label><input type="tel" placeholder="+962 7X XXX XXXX"></div>
+        <div class="form-group" style="margin-bottom:1.25rem"><label>كلمة المرور</label><input type="password" placeholder="8 أحرف على الأقل"></div>
+        <button class="btn btn-red btn-full" onclick="showToast('تم إنشاء الحساب بنجاح!','success')"><i class="fas fa-user-plus"></i> إنشاء الحساب</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <div class="logo-main" style="display:block;cursor:pointer" onclick="goto('home')">تراثنا</div>
+        <div class="logo-sub" style="font-size:.65rem;letter-spacing:3px;color:#555;margin-bottom:.75rem">TURATHUNA</div>
+        <p>تراث أردني أصيل يصل إليك بكل حب. نربطك بأجمل ما أنتجته يد الحرفي الأردني من 18 محافظة.</p>
+        <div class="f-social" style="margin-top:1rem">
+          <a title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>الأقسام</h4>
+        <ul>
+          <li><a onclick="gotoProductsCat('fashion')">الأزياء التراثية</a></li>
+          <li><a onclick="gotoProductsCat('crafts')">الحرف اليدوية</a></li>
+          <li><a onclick="gotoProductsCat('food')">المنتجات الغذائية</a></li>
+          <li><a onclick="gotoProductsCat('gifts')">الهدايا التذكارية</a></li>
+          <li><a onclick="gotoProductsCat('accessories')">الإكسسوارات</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>خدمة العملاء</h4>
+        <ul>
+          <li><a href="#">سياسة الشحن والتوصيل</a></li>
+          <li><a href="#">الإرجاع والاستبدال</a></li>
+          <li><a href="#">الأسئلة الشائعة</a></li>
+          <li><a onclick="goto('contact')">تواصل معنا</a></li>
+          <li><a href="#">تتبع الطلب</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>معلومات</h4>
+        <ul>
+          <li><a onclick="goto('about')">من نحن</a></li>
+          <li><a href="#">سياسة الخصوصية</a></li>
+          <li><a href="#">الشروط والأحكام</a></li>
+          <li><a href="#">سياسة ملفات تعريف الارتباط</a></li>
+          <li><a href="#">المدونة</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2025 تراثنا — جميع الحقوق محفوظة</span>
+      <div class="f-bottom-links">
+        <a href="#">سياسة الخصوصية</a>
+        <a href="#">الشروط والأحكام</a>
+        <a href="#">خريطة الموقع</a>
+      </div>
+      <span style="display:flex;align-items:center;gap:.4rem"><i class="fas fa-shield-alt" style="color:var(--gold)"></i> موقع آمن ومشفر</span>
+    </div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast-container" id="toastContainer"></div>
+
+<script>
+/* ===================== DATA ===================== */
+const PRODUCTS = [
+  {id:1,cat:'fashion',icon:'👘',name:'ثوب فلسطيني مطرز',desc:'ثوب تراثي مطرز يدوياً بالحرير، تصميم أردني فلسطيني أصيل بألوان نابضة بالحياة.',price:85,oldPrice:110,rating:4.9,reviews:42,badge:'sale',isNew:false},
+  {id:2,cat:'fashion',icon:'🧣',name:'شماغ أردني أصيل',desc:'شماغ من أجود أنواع القطن المصري بنسيج متقن، تقليدي بلمسة عصرية.',price:18,oldPrice:null,rating:4.8,reviews:87,badge:'best',isNew:false},
+  {id:3,cat:'fashion',icon:'🥻',name:'عباءة بدوية مزخرفة',desc:'عباءة بدوية فاخرة بتطريز ذهبي على الأطراف، صنعت بخيوط حرير طبيعية.',price:120,oldPrice:150,rating:4.7,reviews:28,badge:'sale',isNew:false},
+  {id:4,cat:'accessories',icon:'📿',name:'عقد فضة وعنبر',desc:'مجوهرات تراثية مصنوعة من الفضة عيار 925 مرصّعة بالعنبر والحجارة الطبيعية.',price:45,oldPrice:null,rating:4.9,reviews:63,badge:null,isNew:true},
+  {id:5,cat:'crafts',icon:'🏺',name:'إبريق فخار مدهون',desc:'فخار يدوي من مدينة الكرك، منقوش بالزهور والأشكال التقليدية بأصباغ طبيعية.',price:35,oldPrice:null,rating:4.8,reviews:19,badge:'new',isNew:true},
+  {id:6,cat:'crafts',icon:'🪡',name:'سجادة صوف يدوية',desc:'سجادة بدوية من الصوف الطبيعي 100%، مقاس 2×3 متر، مصنوعة بأنوال تقليدية.',price:280,oldPrice:350,rating:5.0,reviews:11,badge:'sale',isNew:false},
+  {id:7,cat:'crafts',icon:'🪵',name:'لوحة خشب زيتون منقوشة',desc:'لوحة من خشب الزيتون الأردني المعمّر مع نقوش إسلامية هندسية بالغة الدقة.',price:55,oldPrice:null,rating:4.6,reviews:33,badge:null,isNew:false},
+  {id:8,cat:'crafts',icon:'🔔',name:'صينية نحاسية مزخرفة',desc:'صينية نحاس أصفر بنقوش أردنية تقليدية، مناسبة للديكور أو خدمة الضيوف.',price:70,oldPrice:90,rating:4.9,reviews:45,badge:'sale',isNew:false},
+  {id:9,cat:'food',icon:'🫒',name:'زيت زيتون بكر أجواد',desc:'زيت زيتون بكر ممتاز من بساتين عجلون وأجبون، مصنوع بالطرق التقليدية القديمة.',price:22,oldPrice:null,rating:5.0,reviews:156,badge:'best',isNew:false},
+  {id:10,cat:'food',icon:'🌿',name:'زعتر بلدي أردني',desc:'مزيج الزعتر الأردني مع السماق والسمسم والملح، محضّر وفق الوصفات التقليدية.',price:8,oldPrice:null,rating:5.0,reviews:203,badge:'best',isNew:false},
+  {id:11,cat:'food',icon:'🫙',name:'مربى تين بلدي',desc:'مربى تين طبيعية من مزارع الضفة الأردنية، بدون إضافات صناعية أو حافظات.',price:6,oldPrice:null,rating:4.7,reviews:91,badge:'new',isNew:true},
+  {id:12,cat:'food',icon:'🌶️',name:'بهارات المنسف الأردني',desc:'خلطة البهارات السرية للمنسف الأردني التقليدي، وصفة متوارثة من الأجداد.',price:5,oldPrice:null,rating:4.9,reviews:177,badge:'best',isNew:false},
+  {id:13,cat:'gifts',icon:'🏛️',name:'مجسم خزنة البتراء',desc:'مجسم دقيق للخزنة النبطية البتراء من الرخام الاصطناعي، يد حرفية 100%.',price:40,oldPrice:55,rating:4.9,reviews:88,badge:'sale',isNew:false},
+  {id:14,cat:'gifts',icon:'🏅',name:'ميدالية الأردن الذهبية',desc:'ميدالية ذهبية اللون مع خريطة الأردن والمواقع الأثرية البارزة مجسّمة بدقة.',price:15,oldPrice:null,rating:4.8,reviews:124,badge:null,isNew:false},
+  {id:15,cat:'gifts',icon:'☕',name:'طقم أكواب تراثية (6 قطع)',desc:'طقم 6 أكواب بنقوش تراثية أردنية متنوعة، مناسب كهدية مميزة للضيوف.',price:28,oldPrice:38,rating:4.7,reviews:57,badge:'sale',isNew:false},
+  {id:16,cat:'gifts',icon:'🖼️',name:'لوحة البتراء الفنية',desc:'لوحة فنية بألوان مائية للبتراء، مقاس 40×60 سم، عمل فني أردني أصيل.',price:35,oldPrice:null,rating:4.9,reviews:39,badge:'new',isNew:true},
+  {id:17,cat:'food',icon:'🍯',name:'عسل السدر الأردني',desc:'عسل سدر طبيعي من مناحل جرش وعجلون، ذو رائحة عطرة وفوائد صحية عالية.',price:32,oldPrice:null,rating:5.0,reviews:67,badge:'new',isNew:true},
+  {id:18,cat:'accessories',icon:'💍',name:'خاتم فضة وفيروز',desc:'خاتم فضة عيار 925 مرصّع بحجر الفيروز الطبيعي، تصميم بدوي أصيل.',price:38,oldPrice:50,rating:4.8,reviews:29,badge:'sale',isNew:false},
+  {id:19,cat:'crafts',icon:'🧶',name:'وسادة مطرزة تراثية',desc:'وسادة زينة مطرزة يدوياً بخيوط ملونة، تجمع بين الفن التقليدي والاستخدام اليومي.',price:48,oldPrice:null,rating:4.7,reviews:22,badge:null,isNew:true},
+  {id:20,cat:'gifts',icon:'🕯️',name:'شمعة عطرية بالعود',desc:'شمعة عطرية مصنوعة بزيت العود الأردني، تضفي أجواء تراثية دافئة.',price:20,oldPrice:null,rating:4.6,reviews:41,badge:'new',isNew:true},
+];
+
+const REVIEWS_DB = {
+  1:[{name:'سمر الحمدان',avatar:'س',stars:5,text:'ثوب رائع جداً، التطريز دقيق وأصيل. يذكرني بثياب جدتي.',date:'منذ 3 أيام'},
+     {name:'نور الزعبي',avatar:'ن',stars:5,text:'جودة ممتازة والألوان ثابتة بعد الغسيل. سأطلب المزيد.',date:'منذ أسبوع'},
+     {name:'ليلى البدوي',avatar:'ل',stars:4,text:'جميل جداً لكن حجمه أكبر قليلاً من المتوقع.',date:'منذ أسبوعين'}],
+  9:[{name:'خالد المومني',avatar:'خ',stars:5,text:'أفضل زيت زيتون جربته في حياتي. طعم وأصالة لا يوصفان.',date:'منذ يوم'},
+     {name:'رانيا السعد',avatar:'ر',stars:5,text:'زيت ممتاز للقلي والسلطة. نكهة أردنية حقيقية.',date:'منذ 5 أيام'}],
+};
+
+let cart={};let wishlist=new Set();let currentCat='all';let currentSort='';let discount=0;let currentProductId=null;
+
+/* ===================== NAVIGATION ===================== */
+function goto(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+page).classList.add('active');
+  document.querySelectorAll('.nav-menu a').forEach(a=>a.classList.remove('active'));
+  const link=document.querySelector(`.nav-menu a[data-page="${page}"]`);
+  if(link)link.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(page==='products')renderProducts();
+  if(page==='cart')renderCart();
+  if(page==='checkout')renderCheckout();
+}
+
+function gotoProductsCat(cat){
+  currentCat=cat;
+  goto('products');
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  const btn=[...document.querySelectorAll('.filter-btn')].find(b=>b.getAttribute('onclick')?.includes(cat));
+  if(btn)btn.classList.add('active');
+  renderProducts();
+}
+
+/* ===================== PRODUCTS ===================== */
+function renderProductCard(p,showQuickAdd=true){
+  const inWish=wishlist.has(p.id);
+  let badgeHtml='';
+  if(p.badge==='sale')badgeHtml='<span class="prod-badge badge-sale">خصم</span>';
+  else if(p.badge==='new')badgeHtml='<span class="prod-badge badge-new">جديد</span>';
+  else if(p.badge==='best')badgeHtml='<span class="prod-badge badge-best">الأكثر مبيعاً</span>';
+  const catNames={fashion:'الأزياء',crafts:'الحرف اليدوية',food:'الغذائية',gifts:'الهدايا',accessories:'الإكسسوارات'};
+  const bgColors={fashion:'#f9f0e3',crafts:'#f0ebe3',food:'#f0f5e8',gifts:'#f5efe8',accessories:'#f0eaf5'};
+  return `<div class="prod-card" onclick="openProduct(${p.id})">
+    <div class="prod-card-img">
+      <div class="prod-card-img-bg" style="background:${bgColors[p.cat]||'var(--cream)'}"></div>
+      ${badgeHtml}
+      <button class="prod-wishlist ${inWish?'active':''}" onclick="toggleWish(event,${p.id})">
+        <i class="fa${inWish?'s':'r'} fa-heart"></i>
+      </button>
+      <span style="position:relative;z-index:1;font-size:5rem">${p.icon}</span>
+    </div>
+    <div class="prod-info">
+      <div class="prod-cat">${catNames[p.cat]||p.cat}</div>
+      <div class="prod-name">${p.name}</div>
+      <div class="prod-desc">${p.desc}</div>
+      <div class="prod-stars">
+        <span class="stars">${'★'.repeat(Math.round(p.rating))}${'☆'.repeat(5-Math.round(p.rating))}</span>
+        <span class="stars-count">(${p.reviews})</span>
+      </div>
+      <div class="prod-price-row">
+        <span class="prod-price">${p.price} د.أ</span>
+        ${p.oldPrice?`<span class="prod-old-price">${p.oldPrice} د.أ</span>`:''}
+      </div>
+      ${showQuickAdd?`<div class="prod-actions" onclick="event.stopPropagation()">
+        <button class="btn btn-outline-brown btn-sm" onclick="addToCart(${p.id})"><i class="fas fa-cart-plus"></i> أضف للسلة</button>
+        <button class="btn btn-red btn-sm" onclick="buyNow(${p.id})">اشترِ الآن</button>
+      </div>`:''}
+    </div>
+  </div>`;
+}
+
+function renderProducts(){
+  let items=PRODUCTS.filter(p=>currentCat==='all'||p.cat===currentCat);
+  const q=document.getElementById('navSearch')?.value.trim().toLowerCase();
+  if(q)items=items.filter(p=>p.name.includes(q)||p.desc.includes(q));
+  if(currentSort==='price-asc')items.sort((a,b)=>a.price-b.price);
+  else if(currentSort==='price-desc')items.sort((a,b)=>b.price-a.price);
+  else if(currentSort==='rating')items.sort((a,b)=>b.rating-a.rating);
+  const grid=document.getElementById('productsGrid');
+  if(grid){
+    grid.innerHTML=items.length?items.map(p=>renderProductCard(p)).join(''):`<div class="no-results" style="grid-column:1/-1"><i class="fas fa-search"></i><p>لا توجد نتائج للبحث</p></div>`;
+    document.getElementById('productCount').textContent=`${items.length} منتج`;
+  }
+}
+
+function filterCat(cat,btn){
+  currentCat=cat;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProducts();
+}
+
+function sortProducts(val){currentSort=val;renderProducts();}
+
+function handleSearch(val){
+  const q=val.trim().toLowerCase();
+  if(q){
+    currentCat='all';
+    goto('products');
+    setTimeout(renderProducts,50);
+  }
+}
+
+/* ===================== PRODUCT DETAIL ===================== */
+function openProduct(id){
+  currentProductId=id;
+  const p=PRODUCTS.find(x=>x.id===id);
+  if(!p)return;
+  document.getElementById('detailBreadcrumb').textContent=p.name;
+  const catNames={fashion:'الأزياء التراثية',crafts:'الحرف اليدوية',food:'المنتجات الغذائية',gifts:'الهدايا التذكارية',accessories:'الإكسسوارات'};
+  const save=p.oldPrice?Math.round(p.oldPrice-p.price):0;
+  document.getElementById('detailContent').innerHTML=`
+    <div class="detail-img-area">
+      <div class="detail-img-main">${p.icon}</div>
+      <div class="detail-thumbs">
+        ${[p.icon,'🎁','📦'].map((ic,i)=>`<div class="detail-thumb ${i===0?'active':''}" onclick="this.parentNode.querySelectorAll('.detail-thumb').forEach(t=>t.classList.remove('active'));this.classList.add('active')">${ic}</div>`).join('')}
+      </div>
+    </div>
+    <div class="detail-info">
+      <div class="detail-cat">${catNames[p.cat]||p.cat}</div>
+      <div class="detail-name">${p.name}</div>
+      <div class="detail-stars">
+        <span class="stars" style="font-size:1.1rem">${'★'.repeat(Math.round(p.rating))}${'☆'.repeat(5-Math.round(p.rating))}</span>
+        <span style="font-size:.85rem;color:var(--gray)">${p.rating} من 5 (${p.reviews} تقييم)</span>
+      </div>
+      <div class="detail-price-area">
+        <span class="detail-price">${p.price} د.أ</span>
+        ${p.oldPrice?`<span class="detail-old">${p.oldPrice} د.أ</span><span class="detail-save">وفّر ${save} د.أ</span>`:''}
+      </div>
+      <p class="detail-desc">${p.desc}</p>
+      <div class="detail-attrs">
+        <div class="detail-attr"><div class="detail-attr-label">الأصل</div><div class="detail-attr-val">🇯🇴 أردني 100%</div></div>
+        <div class="detail-attr"><div class="detail-attr-label">المادة</div><div class="detail-attr-val">طبيعية أصيلة</div></div>
+        <div class="detail-attr"><div class="detail-attr-label">الصنع</div><div class="detail-attr-val">يدوي حرفي</div></div>
+        <div class="detail-attr"><div class="detail-attr-label">التوفر</div><div class="detail-attr-val" style="color:green">✓ متوفر</div></div>
+      </div>
+      <div class="qty-row">
+        <span class="qty-label">الكمية:</span>
+        <div class="qty-ctrl">
+          <button onclick="changeDetailQty(-1)">−</button>
+          <span id="detailQty">1</span>
+          <button onclick="changeDetailQty(1)">+</button>
+        </div>
+      </div>
+      <div class="detail-btns">
+        <button class="btn btn-red btn-full" onclick="addToCartDetail()"><i class="fas fa-cart-plus"></i> أضف إلى السلة</button>
+        <button class="btn btn-gold btn-full" onclick="buyNow(${id})"><i class="fas fa-bolt"></i> اشترِ الآن</button>
+        <button class="btn btn-outline-brown btn-full" onclick="toggleWish(null,${id});this.innerHTML=wishlist.has(${id})?'<i class=\\'fas fa-heart\\'></i> في المفضلة':'<i class=\\'far fa-heart\\'></i> أضف للمفضلة'">
+          <i class="${wishlist.has(id)?'fas':'far'} fa-heart"></i> ${wishlist.has(id)?'في المفضلة':'أضف للمفضلة'}
+        </button>
+      </div>
+      <div class="detail-features">
+        <div class="feature-chip"><i class="fas fa-truck"></i> شحن سريع</div>
+        <div class="feature-chip"><i class="fas fa-shield-alt"></i> منتج أصيل مضمون</div>
+        <div class="feature-chip"><i class="fas fa-undo"></i> إرجاع خلال 14 يوم</div>
+        <div class="feature-chip"><i class="fas fa-certificate"></i> شهادة أصالة</div>
+      </div>
+    </div>`;
+  const revs=REVIEWS_DB[id]||[{name:'عبد الله الكرمي',avatar:'ع',stars:5,text:'منتج ممتاز جداً، جودة رائعة وشحن سريع. أنصح الجميع.',date:'منذ أسبوع'}];
+  document.getElementById('reviewsList').innerHTML=revs.map(r=>`
+    <div class="review-card">
+      <div class="review-head">
+        <div class="reviewer">
+          <div class="reviewer-avatar">${r.avatar}</div>
+          <div><div class="reviewer-name">${r.name}</div><div class="reviewer-date">${r.date}</div></div>
+        </div>
+        <div class="stars">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</div>
+      </div>
+      <div class="review-text">${r.text}</div>
+    </div>`).join('');
+  goto('detail');
+}
+
+function changeDetailQty(d){
+  const el=document.getElementById('detailQty');
+  if(!el)return;
+  const v=Math.max(1,parseInt(el.textContent)+d);
+  el.textContent=v;
+}
+
+function addToCartDetail(){
+  if(!currentProductId)return;
+  const qty=parseInt(document.getElementById('detailQty')?.textContent||1);
+  const p=PRODUCTS.find(x=>x.id===currentProductId);
+  if(!p)return;
+  if(cart[p.id])cart[p.id].qty+=qty;
+  else cart[p.id]={...p,qty};
+  updateBadge();
+  showToast(`✓ تمت إضافة "${p.name}" إلى السلة`,'success');
+}
+
+/* ===================== CART ACTIONS ===================== */
+function addToCart(id){
+  const p=PRODUCTS.find(x=>x.id===id);
+  if(!p)return;
+  if(cart[id])cart[id].qty++;
+  else cart[id]={...p,qty:1};
+  updateBadge();
+  showToast(`✓ أُضيف "${p.name}" إلى السلة`,'success');
+}
+
+function buyNow(id){
+  addToCart(id);
+  goto('cart');
+}
+
+function removeFromCart(id){
+  delete cart[id];
+  updateBadge();
+  renderCart();
+}
+
+function changeCartQty(id,d){
+  if(!cart[id])return;
+  cart[id].qty=Math.max(1,cart[id].qty+d);
+  renderCart();
+  updateBadge();
+}
+
+function clearCart(){
+  if(!Object.keys(cart).length)return;
+  cart={};
+  updateBadge();
+  renderCart();
+  showToast('تم إفراغ السلة');
+}
+
+function toggleWish(e,id){
+  if(e){e.stopPropagation();}
+  if(wishlist.has(id)){wishlist.delete(id);showToast('تمت الإزالة من المفضلة');}
+  else{wishlist.add(id);showToast('تمت الإضافة إلى المفضلة ❤️');}
+}
+
+function updateBadge(){
+  const count=Object.values(cart).reduce((s,x)=>s+x.qty,0);
+  document.getElementById('cartBadge').textContent=count;
+  document.getElementById('mCartBadge').textContent=count;
+}
+
+function getSubtotal(){return Object.values(cart).reduce((s,x)=>s+x.price*x.qty,0);}
+
+function renderCart(){
+  const items=Object.values(cart);
+  const list=document.getElementById('cartList');
+  if(!list)return;
+  if(!items.length){
+    list.innerHTML=`<div class="cart-empty"><i class="fas fa-shopping-bag"></i><p>السلة فارغة</p><button class="btn btn-red" onclick="goto('products')" style="margin-top:1rem"><i class="fas fa-shopping-bag"></i> تسوق الآن</button></div>`;
+  } else {
+    list.innerHTML=items.map(p=>`
+      <div class="cart-item">
+        <div class="cart-item-icon">${p.icon}</div>
+        <div class="cart-item-info">
+          <div class="cart-item-name">${p.name}</div>
+          <div class="cart-item-cat" style="font-size:.72rem;color:var(--gold);font-weight:600;margin-bottom:.3rem">${p.cat}</div>
+          <div class="cart-item-price">${(p.price*p.qty).toFixed(2)} د.أ</div>
+        </div>
+        <div class="cart-qty">
+          <button onclick="changeCartQty(${p.id},-1)">−</button>
+          <span>${p.qty}</span>
+          <button onclick="changeCartQty(${p.id},1)">+</button>
+        </div>
+        <button class="cart-remove" onclick="removeFromCart(${p.id})" title="حذف"><i class="fas fa-times"></i></button>
+      </div>`).join('');
+  }
+  updateSummary();
+}
+
+function updateSummary(){
+  const sub=getSubtotal();
+  const tax=sub*0.16;
+  const total=sub+tax-discount;
+  const ss=n=>n.toFixed(2)+' د.أ';
+  const s=document.getElementById;
+  if(s('summarySubtotal'))s('summarySubtotal').textContent=ss(sub);
+  if(s('summaryTax'))s('summaryTax').textContent=ss(tax);
+  if(s('summaryTotal'))s('summaryTotal').textContent=ss(total);
+  if(s('summaryShipping'))s('summaryShipping').textContent=sub>=50?'مجاني 🎉':'3.00 د.أ';
+  if(discount>0&&s('discountRow')){s('discountRow').style.display='flex';s('summaryDiscount').textContent='-'+ss(discount);}
+}
+
+function applyCoupon(){
+  const v=document.getElementById('couponInput').value.trim().toUpperCase();
+  if(v==='TURATH20'){discount=getSubtotal()*0.2;updateSummary();showToast('✓ تم تطبيق خصم 20%!','success');}
+  else if(v==='JORDAN10'){discount=getSubtotal()*0.1;updateSummary();showToast('✓ تم تطبيق خصم 10%!','success');}
+  else showToast('كود الخصم غير صحيح','error');
+}
+
+/* ===================== CHECKOUT ===================== */
+function renderCheckout(){
+  const items=Object.values(cart);
+  const co=document.getElementById('checkoutOrderItems');
+  if(co)co.innerHTML=items.map(p=>`
+    <div class="order-item">
+      <div class="order-item-icon">${p.icon}<div class="order-qty-badge">${p.qty}</div></div>
+      <div class="order-item-name">${p.name}</div>
+      <div class="order-item-price">${(p.price*p.qty).toFixed(2)} د.أ</div>
+    </div>`).join('');
+  const sub=getSubtotal();const tax=sub*.16;
+  ['coSubtotal','coTax','coTotal'].forEach((id,i)=>{
+    const el=document.getElementById(id);
+    if(el)el.textContent=([sub,tax,sub+tax-discount][i]).toFixed(2)+' د.أ';
+  });
+  document.getElementById('orderSuccess').style.display='none';
+  document.getElementById('checkoutContent').style.display='grid';
+}
+
+function selectPayment(el){
+  document.querySelectorAll('.payment-opt').forEach(o=>o.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function submitOrder(){
+  const fields=[
+    {id:'fname',err:'fnameErr',test:v=>v.trim().length>=2},
+    {id:'lname',err:'lnameErr',test:v=>v.trim().length>=2},
+    {id:'email',err:'emailErr',test:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)},
+    {id:'phone',err:'phoneErr',test:v=>v.replace(/\s/g,'').length>=9},
+    {id:'city',err:'cityErr',test:v=>v!==''},
+    {id:'area',err:'areaErr',test:v=>v.trim().length>=2},
+    {id:'address',err:'addressErr',test:v=>v.trim().length>=5},
+  ];
+  let ok=true;
+  fields.forEach(f=>{
+    const el=document.getElementById(f.id);
+    const err=document.getElementById(f.err);
+    const valid=el&&f.test(el.value);
+    if(el)el.classList.toggle('error',!valid);
+    if(err)err.classList.toggle('show',!valid);
+    if(!valid)ok=false;
+  });
+  if(!ok){showToast('يرجى تعبئة جميع الحقول المطلوبة','error');return;}
+  if(!Object.keys(cart).length){showToast('السلة فارغة!','error');return;}
+  const orderNum='TU-'+Date.now().toString().slice(-6);
+  cart={};updateBadge();
+  document.getElementById('orderNum').textContent=orderNum;
+  document.getElementById('checkoutContent').style.display='none';
+  document.getElementById('orderSuccess').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ===================== CONTACT ===================== */
+function submitContact(){
+  const fields=[
+    {id:'cName',err:'cNameErr',test:v=>v.trim().length>=2},
+    {id:'cEmail',err:'cEmailErr',test:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)},
+    {id:'cSubject',err:'cSubjectErr',test:v=>v!==''},
+    {id:'cMsg',err:'cMsgErr',test:v=>v.trim().length>=10},
+  ];
+  let ok=true;
+  fields.forEach(f=>{
+    const el=document.getElementById(f.id);
+    const err=document.getElementById(f.err);
+    const valid=el&&f.test(el.value);
+    if(el)el.classList.toggle('error',!valid);
+    if(err)err.classList.toggle('show',!valid);
+    if(!valid)ok=false;
+  });
+  if(!ok){showToast('يرجى تعبئة الحقول المطلوبة','error');return;}
+  document.getElementById('contactSuccess').classList.add('show');
+  fields.forEach(f=>{const el=document.getElementById(f.id);if(el)el.value='';});
+  setTimeout(()=>document.getElementById('contactSuccess').classList.remove('show'),5000);
+}
+
+/* ===================== ACCOUNT ===================== */
+function switchAccountTab(tab){
+  const isLogin=tab==='login';
+  document.getElementById('loginForm').style.display=isLogin?'block':'none';
+  document.getElementById('registerForm').style.display=isLogin?'none':'block';
+  document.getElementById('loginTab').style.cssText=isLogin?'background:#fff;color:var(--dark);font-weight:700':'background:var(--cream);color:var(--gray);font-weight:500';
+  document.getElementById('registerTab').style.cssText=!isLogin?'background:#fff;color:var(--dark);font-weight:700':'background:var(--cream);color:var(--gray);font-weight:500';
+}
+
+/* ===================== FEATURED ===================== */
+function renderFeatured(){
+  const grid=document.getElementById('featuredGrid');
+  if(!grid)return;
+  const featured=PRODUCTS.filter(p=>p.badge).slice(0,8);
+  grid.innerHTML=featured.map(p=>renderProductCard(p)).join('');
+}
+
+/* ===================== TOAST ===================== */
+function showToast(msg,type=''){
+  const c=document.getElementById('toastContainer');
+  const t=document.createElement('div');
+  t.className='toast '+(type||'');
+  t.innerHTML=msg;
+  c.appendChild(t);
+  setTimeout(()=>{t.style.opacity='0';t.style.transform='translateY(12px)';t.style.transition='.3s';setTimeout(()=>t.remove(),300)},2800);
+}
+
+/* ===================== MOBILE MENU ===================== */
+function toggleMenu(){
+  const m=document.getElementById('mobileMenu');
+  m.style.display=m.style.display==='block'?'none':'block';
+}
+
+/* ===================== NEWSLETTER ===================== */
+function nlSubmit(btn){
+  const inp=btn.previousElementSibling;
+  if(!inp.value||!/\S+@\S+\.\S+/.test(inp.value)){showToast('يرجى إدخال بريد إلكتروني صحيح','error');return;}
+  inp.value='';
+  showToast('✓ شكراً! تم الاشتراك بنجاح.','success');
+}
+
+/* ===================== INIT ===================== */
+window.addEventListener('DOMContentLoaded',()=>{
+  setTimeout(()=>{
+    document.getElementById('loader').classList.add('hide');
+    setTimeout(()=>document.getElementById('loader').remove(),500);
+  },1600);
+  renderFeatured();
+});
+
+document.addEventListener('click',e=>{
+  const m=document.getElementById('mobileMenu');
+  const h=document.getElementById('hamburger');
+  if(m&&m.style.display==='block'&&!m.contains(e.target)&&!h.contains(e.target))m.style.display='none';
+});
+</script>
+</body>
+</html>
